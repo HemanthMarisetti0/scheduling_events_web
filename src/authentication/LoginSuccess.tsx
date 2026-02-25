@@ -16,7 +16,7 @@ function LoginSuccess() {
     } else {
       navigate("/");
     }
-  }, []);
+  }, [login, navigate, params]);
 
   return <div>Logging you in...</div>;
 }
